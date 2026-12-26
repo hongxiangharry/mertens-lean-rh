@@ -1,10 +1,10 @@
-# Generated build, data, and runtime directories
-work/
-build/
-data/
-state/
-logs/
-downloads/
+# Generated build, data, and runtime directories (anchored at repo root)
+/work/
+/build/
+/data/
+/state/
+/logs/
+/downloads/
 *.tar.xz
 SHA256SUMS.txt
 
