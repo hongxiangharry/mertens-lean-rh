@@ -1,0 +1,30 @@
+# Generated build, data, and runtime directories
+work/
+build/
+data/
+state/
+logs/
+downloads/
+*.tar.xz
+SHA256SUMS.txt
+
+# Compiled Lean artifacts
+*.olean
+*.olean.server
+*.olean.private
+*.ilean
+*.ir
+*.ir.sig
+*.setup.json
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
