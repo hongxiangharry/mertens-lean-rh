@@ -1,8 +1,13 @@
 # Explicit Mertens Lower Bound in Lean 4 (Under RH)
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.43941-b31b1b.svg)](https://arxiv.org/abs/2612.43941)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 Formal Lean 4 verification and numerical certificate suite accompanying the paper:
 
-> **Fewer Zeta Zeros Proof of an Explicit Mertens Lower Bound for Lean Using the Riemann Hypothesis**
+> **A Fewer-Zeta-Zeros Proof of an Explicit Mertens Lower Bound for Lean Using the Riemann Hypothesis**  
+> Hongxiang Lin  
+> 📄 [arXiv:2612.43941](https://arxiv.org/abs/2612.43941) · [PDF](https://arxiv.org/pdf/2612.43941)
 
 ## Main Formalized Result
 
@@ -139,6 +144,24 @@ export MERTENS_MATHLIB_DIR=/path/to/mathlib-fc4f59e5   # or set MERTENS_MATHLIB_
                 ├── GlobalMertensLower.lean      Joins Ranges 1-5 (Theorems 1.2 & 1.1)
                 ├── LeftCertified.lean           Combines 5 grids + bridge (Prop. 5.1)
                 └── Band1Bridge.lean, Left*.lean, gen_left_geometry.py, replay_left_*.py
+```
+
+---
+
+## Citation
+
+If you find this paper, Lean 4 formalization, or numerical certificate suite helpful for your research, please consider citing our work:
+
+```bibtex
+@misc{lin2026fewerzetazerosproofexplicitmertens,
+  title         = {A Fewer-Zeta-Zeros Proof of an Explicit Mertens Lower Bound for Lean Using the Riemann Hypothesis},
+  author        = {Hongxiang Lin},
+  year          = {2026},
+  eprint        = {2612.43941},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.NT},
+  url           = {https://arxiv.org/abs/2612.43941}
+}
 ```
 
 ---
